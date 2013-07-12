@@ -1,6 +1,3 @@
-Structure of the Code:
-======================
-
 The code is comprised of several components:
 
 lib/Utility: The utility library
