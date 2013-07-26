@@ -1,0 +1,24 @@
+### Build and Install the LLVM
+
+* You need the same version of LLVM as Giri to compile it _(3.1 or higher)_
+* You would better build the Release+Debug+Assert version of LLVM
+
+### Get the source code of Giri
+
+Currently the Giri uses the same version as LLVM. Thus you can checkout the newest version from [the repository](https://github.com/liuml07/giri.git), or simply download specific version (`tag`s in git)
+
+### Configure
+
+* Create a `build/` directory to avoiding pollute the source code directory
+* `../configure` with following options
+  * `--with-llvmsrc=$HOME/software/llvm-3.1.src/`
+  * `--with-llvmobj=$HOME/software/llvm-3.1.src/build/`
+  * `--enable-debug-symbols --enable-debug-runtime` to build the Debug version of Giri _(Default)_
+  * `--enable-optimized` to build the release version of Giri
+* Moreover, you can specify the CC and CXX environment variables
+
+### Make
+
+* run `make` in the `build/` directory
+* `make test` to check your compilation
+
