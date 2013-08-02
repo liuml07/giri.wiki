@@ -15,7 +15,7 @@ Currently the Giri uses the same version as LLVM. Thus you can checkout the newe
   * `--with-llvmobj=$HOME/software/llvm-3.1.src/build/`
   * `--enable-debug-symbols --enable-debug-runtime` to build the Debug version of Giri _(Default)_
   * `--enable-optimized` to build the release version of Giri
-* Moreover, you can specify the CC and CXX environment variables
+* Moreover, you can specify the CC and CXX environment variables. The compiler should support `-std=c++11` compile flags.
 
 ### Make
 
