@@ -47,8 +47,7 @@ Sometime you would like to specify the slicing criterion by naming the instructi
 
 - Make Giri code, see  [How To Compile Giri](wiki/How-to-Compile-Giri)
 - `$ cd test/UnitTests/test4`
-- `$ echo main 0 > LLVMInstLineNum.txt`
-- `$ make mapping`
-- view the output to find the number of the instruction you'd like to start with, say it's _65_
+- `$ make mapping MAPPING="-maping-function=main"`
+- view the stdout to find the number of the instruction you'd like to start with, say it's _65_
 - `$ echo main 65 > inst.txt` # we'd like to slice from the 65th instruction of main function
 - `make CRITERION="-criterion-inst=inst.txt"` # Please remove all the CRITERION variables first from the Makefile
