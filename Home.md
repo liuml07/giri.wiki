@@ -6,6 +6,7 @@ This project was firstly developed by [Sahoo, Swarup Kumar] (http://web.engr.ill
 
 1. [How To Compile Giri](wiki/How-to-Compile-Giri)
 2. [Hello World!](wiki/Hello-World)
+3. [Example Usage](wiki/Example-Usage)
 
 ## Development
 
