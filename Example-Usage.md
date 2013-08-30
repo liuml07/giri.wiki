@@ -32,7 +32,7 @@ Here is the example case, the example 1 of the paper [Dynamic Program Slicing](h
     29.    return y;
     30.}
 
-Given the input `x = 10`, we can see that the source line numbers affect the `printf` statement at line 27 are: **8 10**
+Given the input `x = 10`, we can see that the source line numbers affect the `printf` statement at line 27 are: **9, 22, 27**
 
 ### Run With Line number of Code ###
 The most convenient way to use Giri is to slice from one line of a source file.
