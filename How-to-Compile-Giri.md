@@ -22,4 +22,4 @@ Currently the Giri uses the same version as LLVM. Thus you can checkout the newe
 ### Make
 
 * run `make` in the `build/` directory
-* `make test` to check your compilation
+* `make test` in the top level of Giri to check your compilation
