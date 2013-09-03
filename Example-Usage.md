@@ -29,10 +29,13 @@ Here is the example case, the example 1 of the paper [Dynamic Program Slicing](h
     26.    printf("%d\n", y);
     27.    printf("%d\n", z);
     28.
-    29.    return y;
+    29.    return z;
     30.}
 
 Given the input `x = 10`, we can see that the source line numbers affect the `printf` statement at line 27 are: **9, 22, 27**
+
+### Run Without Parameters ###
+The default slicing criterion is the `ret` instruction at the `main` function. Notice that there is only one `return` when the main executes in dynamic slicing. Just 'make' will give you the same result since the `z` was used in the `ret` instruction.
 
 ### Run With Line number of Code ###
 The most convenient way to use Giri is to slice from one line of a source file.
