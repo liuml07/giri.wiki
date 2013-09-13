@@ -1,17 +1,17 @@
 Here is the Hello World example.
 
 ### The sample code ###
-    #include <stdio.h>
-
-    int main(int argc, char *argv[])
-    {
-        int ret;
-
-        printf("Hello ");
-        ret = printf("World!\n");
- 
-        return ret;
-    }
+    01. #include <stdio.h>
+    02. 
+    03. int main(int argc, char *argv[])
+    04. {
+    05.    int ret;
+    06.
+    07.    printf("Hello ");
+    08.    ret = printf("World!\n");
+    09.
+    10.    return ret;
+    11. }
 
 We can see that the source line numbers affect the `return` statement are: **8 10**
 
