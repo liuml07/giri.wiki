@@ -32,4 +32,4 @@ We can see that the source line numbers affect the `return` statement are: **8 1
 
 ### Dive Further ###
 
-Now we rely on the default behavior of slicing criterion, which is the first `return` statement in the `main` function. You can also explore the `start-slice` option to specify the function name and the instruction number as the criterion, i.e. the starting point.
+Now we rely on the default behavior of slicing criterion, which is the first `return` statement in the `main` function. You can also explore the `start-slice` option to specify the function name and the instruction number as the criterion, i.e. the starting point. See more [examples](Example-Usage).
