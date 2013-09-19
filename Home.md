@@ -9,8 +9,8 @@ This project was firstly developed by [Sahoo, Swarup Kumar] (http://web.engr.ill
 3. [Example Usage](wiki/Example-Usage)
 
 ## Development
-* There are lots of work in the [TODO List] (TODO)
-* [Structure of the Code](Structure-of-the-Code)
+* There are lots of work in the [TODO List](wiki/TODO)
+* [Structure of the Code](wiki/Structure-of-the-Code)
 
 ## FAQ
 
