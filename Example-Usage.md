@@ -43,7 +43,7 @@ The most convenient way to use Giri is to slice from one line of a source file.
 - Make Giri code, see  [How To Compile Giri](wiki/How-to-Compile-Giri)
 - `cd test/UnitTests/test4`
 - `$ echo example.c 27 > loc.txt` # we'd like to slice from the line 27 of example.c
-- `make CRITERION="-criterion-loc=loc.txt"` # Please remove all the CRITERION variables first from the Makefile
+- `make CRITERION="-criterion-loc=loc.txt"`
 
 ### Run With Instruction Count ###
 Sometime you would like to specify the slicing criterion by naming the instruction count for a given function. Thus you should provide the function name and the instruction number. Every instruction is assigned with a unique number by the _SourceLineMapping_ pass.
@@ -53,4 +53,4 @@ Sometime you would like to specify the slicing criterion by naming the instructi
 - `$ make mapping MAPPING="-maping-function=main"`
 - view the stdout to find the number of the instruction you'd like to start with, say it's _65_
 - `$ echo main 65 > inst.txt` # we'd like to slice from the 65th instruction of main function
-- `make CRITERION="-criterion-inst=inst.txt"` # Please remove all the CRITERION variables first from the Makefile
+- `make CRITERION="-criterion-inst=inst.txt"`
