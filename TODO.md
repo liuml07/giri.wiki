@@ -1,5 +1,4 @@
-
-1. Make the code up to date (with LLVM 3.4)
+1. Make Giri code runnable at other platforms besides Linux, e.g. Mac OS X, Cygwin, and FreeBSD.
 2. Improve the performance of locking mechanism at the `runtime`
 3. Add `tool/Tracer.cpp` to the make list
     * It was removed when upgrading to LLVM 3.4
