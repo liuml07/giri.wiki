@@ -4,5 +4,5 @@
 * Try large test cases like _nginx_, _squid_, etc
 * Consider more special function calls in `TracingNoGiri::visitSpecialCall()` function of the tracing pass
 * Write more unit tests with complicated direct/indirect recursive function calls.
-* Double check the \texttt{TraceFile.cpp} to make sure the thread id be checked correctly
+* Double check the `TraceFile.cpp` to make sure the thread id be checked correctly
 * Parallelize the code writing the entry cache to trace file and adding entry to the cache.
