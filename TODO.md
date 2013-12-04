@@ -6,3 +6,4 @@
 * Write more unit tests with complicated direct/indirect recursive function calls.
 * Double check the `TraceFile.cpp` to make sure the thread id be checked correctly
 * Parallelize the code writing the entry cache to trace file and adding entry to the cache.
+* Suppor the BFS besides DFS when traversing the trace file
