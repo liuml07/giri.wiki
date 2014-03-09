@@ -2,6 +2,7 @@
 
 * You need the same version of LLVM as Giri to compile it _(3.1 or higher)_
 * You would better build the Release+Debug+Assert version of LLVM
+* If you build the LLVM using GCC, version `4.7.3-r1` is recommended.
 
 ### Get the source code of Giri
 
