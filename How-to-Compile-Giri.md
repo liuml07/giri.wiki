@@ -6,7 +6,11 @@
 
 ### Get the source code of Giri
 
-Currently the Giri uses the same version as LLVM. Thus you can checkout the newest version from [the repository](https://github.com/liuml07/giri.git), or simply download specific version (`tag`s in git)
+Currently the Giri uses the same version as LLVM.
+
+* You can checkout the newest version from [the repository](https://github.com/liuml07/giri.git)
+* For stable release version, please switch to a specific release tag. Run `git tag` to show all versions.
+* Or simply download tar files of specific version from [release page](https://github.com/liuml07/giri/releases)
 
 ### Configure
 
