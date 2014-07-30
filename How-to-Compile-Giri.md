@@ -3,6 +3,7 @@
 * You need the same version of LLVM as Giri to compile it (`3.1`, `3.4` and `svn` version)
 * You'd better build the Release+Debug+Assert version of LLVM
 * If you build the LLVM using GCC, version `4.7.3-r1` or higher is recommended.
+* Refer to `utils/install_llvm.sh` if you find it too compilicated
 
 ### Get the source code of Giri
 
@@ -24,7 +25,7 @@ Currently the Giri uses the same version as LLVM.
   * `--enable-optimized` to build the release version of Giri
 * Moreover, you can specify the CC and CXX environment variables. The compiler should support `-std=c++11` compile flags.
 
-### Make
+### Build and Test
 
 * run `make` in the `build/` directory
 * `make test` in the top level of Giri to check your compilation
