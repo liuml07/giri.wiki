@@ -1,8 +1,8 @@
 ### Build LLVM
 
-* You need the same version of LLVM as Giri to compile it (`3.1`, `3.4` and `svn` version)
-* You'd better build the Release+Debug+Assert version of LLVM
-* If you build the LLVM using GCC, version `4.7.3-r1` or higher is recommended.
+* Need the same version of LLVM as Giri (`3.1`, `3.4` and `svn` version)
+* Recommend _Release+Debug+Assert_ version of LLVM and Giri
+* Compile with: GCC `4.7.3-r1` and higher, or Clang `3.4` and higher
 * Refer to `utils/install_llvm.sh` if you find it too complicated
 
 ### Get Giri
