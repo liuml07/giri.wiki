@@ -25,4 +25,4 @@
 ### Build and Test
 
 * run `make` in the `build/` directory
-*`make -C test` in the top level of Giri to check your compilation
+* `make -C test` in the top level of Giri to check your compilation
