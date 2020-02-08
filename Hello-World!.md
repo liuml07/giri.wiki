@@ -17,7 +17,7 @@ We can see that the source line numbers affect the `return` statement are: **8 1
 
 ### Run the hello world example ###
 
-- Make Giri code, see  [How To Compile Giri](wiki/How-to-Compile-Giri)
+- Make Giri code, see  [How To Compile Giri](https://github.com/liuml07/giri/wiki/How-to-Compile-Giri)
 - `cd test/HelloWorld`
 - `make`
 
